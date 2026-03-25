@@ -1,0 +1,5 @@
+{
+  "name": "Nexus E-Commerce",
+  "description": "A modern, scalable e-commerce application built with a modular micro-frontend inspired architecture, featuring real-time cart updates and a clean, responsive UI.",
+  "requestFramePermissions": []
+}
